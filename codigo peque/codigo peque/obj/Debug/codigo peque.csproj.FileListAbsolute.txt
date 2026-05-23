@@ -1,0 +1,7 @@
+C:\Users\Esneyder Lozano Diaz\Documents\Visual Studio 2022\codigo peque\codigo peque\bin\Debug\codigo peque.exe.config
+C:\Users\Esneyder Lozano Diaz\Documents\Visual Studio 2022\codigo peque\codigo peque\bin\Debug\codigo peque.exe
+C:\Users\Esneyder Lozano Diaz\Documents\Visual Studio 2022\codigo peque\codigo peque\bin\Debug\codigo peque.pdb
+C:\Users\Esneyder Lozano Diaz\Documents\Visual Studio 2022\codigo peque\codigo peque\obj\Debug\codigo peque.csproj.AssemblyReference.cache
+C:\Users\Esneyder Lozano Diaz\Documents\Visual Studio 2022\codigo peque\codigo peque\obj\Debug\codigo peque.csproj.CoreCompileInputs.cache
+C:\Users\Esneyder Lozano Diaz\Documents\Visual Studio 2022\codigo peque\codigo peque\obj\Debug\codigo peque.exe
+C:\Users\Esneyder Lozano Diaz\Documents\Visual Studio 2022\codigo peque\codigo peque\obj\Debug\codigo peque.pdb
